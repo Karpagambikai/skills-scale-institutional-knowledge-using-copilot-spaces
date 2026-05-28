@@ -75,7 +75,104 @@ Project Managers coordinate delivery activities, manage schedules, risks, and co
 
 ---
 
+## UX/UI Designer
+
+### Role Summary
+UX/UI Designers translate requirements into intuitive, user-centered product experiences. They collaborate closely with Product Managers and Developers to ensure solutions are both functional and usable.
+
+### Responsibilities
+- Design user interfaces and user flows aligned with product requirements
+- Conduct user research and usability testing to validate design decisions
+- Create design specifications, wireframes, and prototypes
+- Collaborate with Developers on implementation feasibility and best practices
+- Work with QA to ensure designs are testable and meet acceptance criteria
+- Advocate for user needs and accessibility standards throughout development
+
+### Goals
+- Deliver intuitive, accessible user experiences
+- Reduce time from design to implementation
+- Ensure design consistency and brand alignment
+- Maximize user satisfaction and adoption
+
+### Typical Communication
+- Design reviews and feedback sessions with Product Managers and Developers
+- User testing reports and design recommendations
+- Design system documentation and component libraries
+- Participation in sprint planning and retrospectives
+
+### Interactions
+- Works with **Product Managers** on requirements, user research, and prioritization
+- Collaborates with **Developers** on implementation feasibility and technical constraints
+- Partners with **QA** on testability and acceptance criteria validation
+
+---
+
+## DevOps Engineer
+
+### Role Summary
+DevOps Engineers establish and maintain the infrastructure, CI/CD pipelines, and deployment processes that enable reliable, scalable delivery. They advise on operational best practices and ensure system reliability throughout the project lifecycle.
+
+### Responsibilities
+- Design, build, and maintain CI/CD pipelines for automated testing and deployment
+- Configure and manage infrastructure (cloud platforms, containers, monitoring)
+- Ensure deployment reliability, performance, and security
+- Monitor system health, availability, and incident response
+- Document deployment procedures and rollback strategies
+- Advise teams on operational excellence, scalability, and disaster recovery
+
+### Goals
+- Reduce deployment friction and cycle time
+- Maximize system uptime and reliability
+- Enable fast, safe deployments with minimal risk
+- Maintain secure, cost-effective infrastructure
+
+### Typical Communication
+- Deployment planning and release coordination
+- Infrastructure and CI/CD documentation
+- Incident response and post-mortems
+- Collaboration during planning phase to identify operational risks
+
+### Interactions
+- Supports **Developers** during implementation and testing phases
+- Works with **QA** to ensure test environments and automation infrastructure
+- Coordinates with **Project Managers** during release and deployment phases
+- Collaborates with incident response teams during production issues
+
+---
+
+## Stakeholder Advocate
+
+### Role Summary
+Stakeholder Advocates represent specific customer or business groups throughout the project lifecycle. They ensure underrepresented perspectives are heard and that decisions remain aligned with stakeholder needs and priorities.
+
+### Responsibilities
+- Represent and advocate for specific stakeholder or customer group perspectives
+- Collect, synthesize, and communicate stakeholder feedback to the team
+- Validate solutions against stakeholder requirements and expectations
+- Escalate conflicts between stakeholder needs and product direction
+- Participate in key decisions to ensure stakeholder alignment
+- Bridge communication gaps between technical teams and stakeholders
+
+### Goals
+- Ensure stakeholder needs are prioritized and understood
+- Reduce misalignment and scope creep from hidden stakeholder requirements
+- Increase stakeholder satisfaction and adoption
+- Drive accountability for delivering on stakeholder commitments
+
+### Typical Communication
+- Regular stakeholder feedback sessions and surveys
+- Status updates and decision documentation shared with stakeholders
+- Escalation summaries for conflicting priorities
+- Participation in select planning, review, and retrospective meetings
+
+### Interactions
+- Reports to and coordinates with **Product Managers** on priorities and feedback
+- Communicates directly with **Project Managers** on timeline and dependency concerns
+- Provides input to **Developers** and **Designers** on stakeholder requirements and acceptance
+- Participates in demos and release planning to ensure stakeholder readiness
+
+---
+
 ## How these personas are used in the exercise
 - Use these persona definitions to frame scenarios and sample interactions in the Skills Exercise.
 - Each persona can be used as a persona prompt for Copilot Spaces to shape role-specific guidance.
-
